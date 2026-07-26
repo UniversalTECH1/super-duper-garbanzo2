@@ -484,37 +484,37 @@ do
 						end
 					end)
 					v1:AddTheme({
-						Name = "Purple Neon",
-						Accent = Color3.fromHex("#c026d3"),
-						Dialog = Color3.fromHex("#1a0033"),
-						Outline = Color3.fromHex("#e879f9"),
-						Text = Color3.fromHex("#f3e8ff"),
-						Placeholder = Color3.fromHex("#d8b4fe"),
-						Background = Color3.fromHex("#0c001f"),
-						Button = Color3.fromHex("#3b0764"),
-						Icon = Color3.fromHex("#e879f9"),
+						Name = "Midnight Black",
+						Accent = Color3.fromHex("#0a0a0a"),
+						Dialog = Color3.fromHex("#111111"),
+						Outline = Color3.fromHex("#2a2a2a"),
+						Text = Color3.fromHex("#f5f5f5"),
+						Placeholder = Color3.fromHex("#737373"),
+						Background = Color3.fromHex("#050505"),
+						Button = Color3.fromHex("#181818"),
+						Icon = Color3.fromHex("#a3a3a3"),
 					})
 					v1:AddTheme({
-						Name = "Cyber Purple",
-						Accent = Color3.fromHex("#a855f7"),
-						Dialog = Color3.fromHex("#1f0a33"),
-						Outline = Color3.fromHex("#c084fc"),
-						Text = Color3.fromHex("#f3e8ff"),
-						Placeholder = Color3.fromHex("#c4b5fd"),
-						Background = Color3.fromHex("#0f051a"),
-						Button = Color3.fromHex("#4c1d95"),
-						Icon = Color3.fromHex("#d946ef"),
+						Name = "Obsidian",
+						Accent = Color3.fromHex("#27272a"),
+						Dialog = Color3.fromHex("#18181b"),
+						Outline = Color3.fromHex("#52525b"),
+						Text = Color3.fromHex("#fafafa"),
+						Placeholder = Color3.fromHex("#a1a1aa"),
+						Background = Color3.fromHex("#09090b"),
+						Button = Color3.fromHex("#27272a"),
+						Icon = Color3.fromHex("#d4d4d8"),
 					})
 					v1:AddTheme({
-						Name = "Magenta Neon",
-						Accent = Color3.fromHex("#ff00ff"),
-						Dialog = Color3.fromHex("#140022"),
-						Outline = Color3.fromHex("#ff77ff"),
-						Text = Color3.fromHex("#ffffff"),
-						Placeholder = Color3.fromHex("#ff99ff"),
-						Background = Color3.fromHex("#0a0014"),
-						Button = Color3.fromHex("#4a007a"),
-						Icon = Color3.fromHex("#ff00ff"),
+						Name = "Shadow",
+						Accent = Color3.fromHex("#111827"),
+						Dialog = Color3.fromHex("#1f2937"),
+						Outline = Color3.fromHex("#374151"),
+						Text = Color3.fromHex("#f9fafb"),
+						Placeholder = Color3.fromHex("#9ca3af"),
+						Background = Color3.fromHex("#030712"),
+						Button = Color3.fromHex("#1f2937"),
+						Icon = Color3.fromHex("#9ca3af"),
 					})
 					v1:AddTheme({
 						Name = "Halloween",
@@ -563,7 +563,7 @@ do
 					v79 = v1:CreateWindow({
 						Title = "Kryzen Hub",
 						Icon = "zap",
-						Author = "YT: Kr4yzenHub",
+						Author = "discord: https://discord.gg/EHpW2JZT6t",
 						Folder = "ToolScriptsHub",
 						Size = UDim2.fromOffset(580, 460),
 						MinSize = Vector2.new(560, 350),
@@ -593,10 +593,10 @@ do
 					})
 					v79:Tag({
 						Title = "Beta",
-						Color = Color3.fromHex("#a855f7"),
+						Color = Color3.fromHex("#0a0a0a"),
 						Radius = 8,
 					})
-					v1:SetTheme("Purple Neon")
+					v1:SetTheme("Midnight Black")
 					v79:ToggleTransparency(true)
 
 					local u80 = v1
@@ -828,7 +828,7 @@ do
 				})
 
 				v104:Paragraph({
-					Title = "Zuri Hub",
+					Title = "Kryzen Hub",
 					Desc = "The only MM2 Hub you will need!",
 				})
 				v104:Divider()
@@ -906,7 +906,7 @@ do
 				})
 
 				local t7 = {
-					Title = "Teleport to Player",
+					Title = "Teleport Player",
 					Desc = "Move your character next to the selected player",
 				}
 				local u115 = Players
@@ -986,11 +986,11 @@ do
 			end
 
 			local v124 = v79:Section({
-				Title = "Farms",
+				Title = "AutoFarm	",
 				Icon = "bitcoin",
 				Opened = false,
 			}):Tab({
-				Title = "Autofarm Settings",
+				Title = "AutoFarm Settings",
 				Icon = "settings",
 				Locked = false,
 			})
@@ -1001,14 +1001,14 @@ do
 			})
 			v124:Divider()
 			v124:Dropdown({
-				Title = "Farm Type",
+				Title = "AutoFarm Type",
 				Values = {
 					"Egg",
 					"Coin",
 					"Candy",
-					"SnowToken",
+					"Shells",
 				},
-				Value = "SnowToken",
+				Value = "Shells",
 				Callback = function(p24)
 					s1 = p24
 				end,
@@ -1027,7 +1027,7 @@ do
 			})
 
 			local t10 = {
-				Title = "Enable Autofarm",
+				Title = "Off Autofarm",
 				Default = false,
 			}
 			local u126 = t1
@@ -1131,7 +1131,7 @@ do
 
 			v128:Button(t11)
 			v131 = v79:Section({
-				Title = "ESP",
+				Title = "Advanced ESP",
 				Icon = "eye",
 				Opened = false,
 			}):Tab({
@@ -1277,20 +1277,20 @@ do
 			end
 		end)
 		v131:Toggle({
-			Title = "Enable ESP",
+			Title = "ON ESP",
 			Callback = function(p28)
 				u132 = p28
 			end,
 		})
 		v131:Toggle({
-			Title = "Enable Hitbox",
+			Title = "ON Hitbox",
 			Callback = function(p29)
 				u133 = p29
 			end,
 		})
 
 		local t14 = {
-			Title = "Enable Tracers",
+			Title = "Show Everyone Lines",
 		}
 		local u159 = Players
 		local u160 = LocalPlayer
@@ -1319,7 +1319,7 @@ do
 
 		v131:Toggle(t14)
 		v131:Toggle({
-			Title = "Show Names",
+			Title = "Show Everyone Names",
 			Callback = function(p31)
 				u135 = p31
 			end,
@@ -1359,11 +1359,11 @@ do
 			u170()
 		end)
 		v171 = v79:Section({
-			Title = "Murderer Tools",
+			Title = "Murderer UI",
 			Icon = "axe",
 			Opened = false,
 		}):Tab({
-			Title = "Murderer",
+			Title = "Murderer Tools",
 			Icon = "axe",
 			Locked = false,
 		})
@@ -1550,11 +1550,11 @@ do
 	v171:Button(t18)
 
 	local v184 = v79:Section({
-		Title = "Sheriff Tools",
+		Title = "Sheriff UI",
 		Icon = "siren",
 		Opened = false,
 	}):Tab({
-		Title = "Sheriff",
+		Title = "Sheriff Tools",
 		Icon = "siren",
 		Locked = false,
 	})
