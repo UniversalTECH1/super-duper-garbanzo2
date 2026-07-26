@@ -561,9 +561,9 @@ do
 						Icon = Color3.fromHex("#a1a1aa"),
 					})
 					v79 = v1:CreateWindow({
-						Title = "Zuri Hub",
+						Title = "Kryzen Hub",
 						Icon = "zap",
-						Author = "YT: ZuriScripts",
+						Author = "YT: Kr4yzenHub",
 						Folder = "ToolScriptsHub",
 						Size = UDim2.fromOffset(580, 460),
 						MinSize = Vector2.new(560, 350),
@@ -582,7 +582,7 @@ do
 						},
 					})
 					v79:EditOpenButton({
-						Title = "Zuri Hub",
+						Title = "Kryzen Hub",
 						Icon = "crown",
 						CornerRadius = UDim.new(0, 16),
 						StrokeThickness = 2,
@@ -2231,4 +2231,4 @@ spawn8(function()
 	end
 end)
 u23 = false
-print("Zuri Hub Loaded")
+print("Kryzen Hub Loaded")
