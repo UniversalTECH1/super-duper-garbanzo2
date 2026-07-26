@@ -1,6 +1,3 @@
--- This file was generated at discord.gg/syncrypt
--- MoonVeil Deobfuscator Created By Skynex Okinbru
-
 local v1 = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
 local LocalPlayer, u9, HumanoidRootPart, u23, u26, u27, u28, u32, u33, t1, u37, t2, v39, v56, v58, v61, v63, n8, v69, u75, u76, v79
 
