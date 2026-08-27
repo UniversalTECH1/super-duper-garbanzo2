@@ -561,9 +561,9 @@ do
 						Icon = Color3.fromHex("#a1a1aa"),
 					})
 					v79 = v1:CreateWindow({
-						Title = "Kryzen Hub",
+						Title = "Znex Scriptly",
 						Icon = "zap",
-						Author = "discord: https://discord.gg/EHpW2JZT6t",
+						Author = "Znex Hub",
 						Folder = "ToolScriptsHub",
 						Size = UDim2.fromOffset(580, 460),
 						MinSize = Vector2.new(560, 350),
@@ -828,7 +828,7 @@ do
 				})
 
 				v104:Paragraph({
-					Title = "Kryzen Hub",
+					Title = "Znex Community",
 					Desc = "The only MM2 Hub you will need!",
 				})
 				v104:Divider()
@@ -2231,4 +2231,4 @@ spawn8(function()
 	end
 end)
 u23 = false
-print("Kryzen Hub Loaded")
+print("Znex Script Loaded")
