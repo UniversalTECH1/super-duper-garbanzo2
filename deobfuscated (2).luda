@@ -582,7 +582,7 @@ do
 						},
 					})
 					v79:EditOpenButton({
-						Title = "Kryzen Hub",
+						Title = "Znex Hub",
 						Icon = "crown",
 						CornerRadius = UDim.new(0, 16),
 						StrokeThickness = 2,
